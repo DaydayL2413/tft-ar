@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# 虚拟环境
+.venv/
+venv/
+env/
+
+# 运行产物（体积大、可由代码重新生成，不纳入版本控制）
+outputs/
+lightning_logs/
+TFT_Results*/
+*.ckpt
+*.pt
+*.log
+
+# 压缩包与模型权重（阶段①的 result_best_model.zip 可达 1 GB 量级）
+*.zip
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
